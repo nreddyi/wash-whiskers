@@ -1455,3 +1455,8 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
   .bn-text, .bn-right .bn-text { position: relative !important; left: auto !important; top: auto !important; bottom: auto !important; transform: none !important; max-width: none !important; text-align: center !important; padding: 0 1.4rem 5.4rem !important; margin-top: -1.2rem !important; }
   .bn-h, .bn-right .bn-h { font-size: 2rem !important; }
 }
+/* corporate-7 v4: whole photo always visible (no cropping) */
+.bn-img { width: auto !important; height: 100% !important; aspect-ratio: 1.4 / 1 !important; max-width: 64%; object-fit: contain !important; object-position: right center !important; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%) !important; mask-image: linear-gradient(90deg, transparent 0, #000 22%) !important; }
+@media (max-width: 900px) {
+  .bn-img { width: 100% !important; max-width: none; height: auto !important; aspect-ratio: auto !important; object-fit: contain !important; -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent 100%) !important; mask-image: linear-gradient(180deg, #000 80%, transparent 100%) !important; }
+}
