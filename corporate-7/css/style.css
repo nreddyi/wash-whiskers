@@ -1440,3 +1440,18 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 }
 @media (min-width: 901px) { .bn-right .bn-text { max-width: 42% !important; } .bn-right .bn-h { font-size: clamp(2.2rem, 3.3vw, 3.5rem) !important; } }
 @media (min-width: 1100px) { .hero-bn { height: clamp(560px, 52vw, 1000px) !important; } }
+/* corporate-7 v3: shorter banner, smaller image, fixed heading position */
+.hero-bn { height: clamp(440px, 40vw, 600px) !important; background: linear-gradient(120deg, #00586B 0%, #00657C 60%, #0A7A8F 100%) !important; }
+.hero-bn::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(circle at 8% 18%, rgba(92,255,251,.14), transparent 38%), radial-gradient(circle at 30% 110%, rgba(92,255,251,.10), transparent 40%); pointer-events: none; }
+.bn-img { left: auto !important; right: 0 !important; width: 62% !important; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 28%) !important; mask-image: linear-gradient(90deg, transparent 0, #000 28%) !important; }
+.bn-slide::after { background: none !important; }
+.bn-text, .bn-right .bn-text { left: clamp(1.5rem, 7vw, 7.5rem) !important; right: auto !important; top: 50% !important; transform: translateY(-50%) !important; text-align: left !important; max-width: min(560px, 40%) !important; }
+.bn-h, .bn-right .bn-h { font-size: clamp(2.2rem, 3.6vw, 3.6rem) !important; text-shadow: none; }
+.bn-nav { bottom: 2rem !important; }
+@media (max-width: 900px) {
+  .hero-bn { height: auto !important; min-height: 0; max-height: none; display: grid !important; }
+  .bn-slide, .bn-slide.on { position: relative !important; inset: auto; grid-area: 1 / 1; display: flex !important; flex-direction: column; }
+  .bn-img { position: relative !important; width: 100% !important; height: auto !important; aspect-ratio: 4 / 3 !important; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%) !important; mask-image: linear-gradient(180deg, #000 72%, transparent 100%) !important; }
+  .bn-text, .bn-right .bn-text { position: relative !important; left: auto !important; top: auto !important; bottom: auto !important; transform: none !important; max-width: none !important; text-align: center !important; padding: 0 1.4rem 5.4rem !important; margin-top: -1.2rem !important; }
+  .bn-h, .bn-right .bn-h { font-size: 2rem !important; }
+}
