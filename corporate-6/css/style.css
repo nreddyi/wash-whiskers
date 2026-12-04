@@ -1568,3 +1568,11 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 .pd-icons li span { width: 48px; height: 48px; border-radius: 14px; background: var(--blue); color: var(--aqua); }
 .pd-icons li svg { width: 24px; height: 24px; }
 @media (max-width: 560px) { .pd-feats.pd-icons { grid-template-columns: repeat(2, 1fr); } }
+/* PDP: suitable-for row at top */
+.pd-suit { margin-bottom: 1.2rem; }
+.ps-row { display: flex; flex-wrap: wrap; gap: .6rem; }
+.ps-it { display: flex; align-items: center; gap: .6rem; background: #F4FAFB; border: 1px solid #DCEFF1; border-radius: 14px; padding: .55rem .9rem .55rem .55rem; }
+.ps-it > span { width: 34px; height: 34px; flex: none; border-radius: 10px; background: var(--mint); color: var(--teal); display: grid; place-items: center; }
+.ps-it svg { width: 18px; height: 18px; }
+.ps-it small { display: block; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6B97A0; }
+.ps-it b { color: var(--blue); font-size: .88rem; }
