@@ -1576,3 +1576,18 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 .ps-it svg { width: 18px; height: 18px; }
 .ps-it small { display: block; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6B97A0; }
 .ps-it b { color: var(--blue); font-size: .88rem; }
+/* hero: less text, life-size pets */
+.hero.hero-car { min-height: 720px; display: flex; align-items: center; justify-content: center; }
+.hero-car .hero-copy { max-width: 500px !important; margin: 0 auto !important; padding: 0 !important; position: relative; z-index: 3; }
+.hero-car .hc-s .hc-h { font-size: clamp(2.6rem, 3.9vw, 3.7rem) !important; margin-bottom: 2rem !important; }
+.hero-car .hero-btns { flex-wrap: wrap; justify-content: center; }
+.hero-car .hp-dog { width: min(29vw, 430px) !important; height: 610px !important; left: 2.5% !important; }
+.hero-car .hp-cat { width: min(28vw, 415px) !important; height: 585px !important; right: 2.5% !important; }
+@media (max-width: 1280px) { .hero-car .hp-dog { width: 27vw !important; height: 520px !important; } .hero-car .hp-cat { width: 26vw !important; height: 500px !important; } .hero-car .hero-copy { max-width: 420px !important; } }
+@media (max-width: 1100px) and (min-width: 761px) { .hero.hero-car { display: block; min-height: 0; padding: 4rem 0 440px; } .hero-car .hp-dog { width: 44% !important; height: 400px !important; } .hero-car .hp-cat { width: 44% !important; height: 380px !important; } }
+@media (max-width: 760px) { .hero.hero-car { display: block; min-height: 0; padding: 3rem 0 330px !important; } .hero-car .hp-dog { width: 48% !important; height: 300px !important; left: 1% !important; } .hero-car .hp-cat { width: 48% !important; height: 285px !important; right: 1% !important; } .hero-car .hc-s .hc-h { font-size: 2.2rem !important; } }
+.hero-car .hero-copy { max-width: 560px !important; }
+.hero-car .hc-s .hc-h { font-size: clamp(2.4rem, 3.2vw, 3.3rem) !important; }
+.hero-car .hero-nav { margin-top: 1.8rem; }
+@media (max-width: 1280px) and (min-width: 1101px) { .hero-car .hero-copy { max-width: 470px !important; } .hero-car .hc-s .hc-h { font-size: 2.7rem !important; } }
+@media (min-width: 1500px) { .hero-car .hero-copy { max-width: 660px !important; } }
