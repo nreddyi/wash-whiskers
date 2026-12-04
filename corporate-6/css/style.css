@@ -1531,3 +1531,11 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 .am-tile svg { width: 26px; height: 26px; }
 .am-tile b { color: var(--blue); font-size: .9rem; line-height: 1.3; }
 @media (max-width: 560px) { .am-tiles { grid-template-columns: repeat(2, 1fr); } }
+/* solutions: 10 concerns layout */
+.sol-tiles.st-concern { grid-template-columns: repeat(5, 1fr); gap: .8rem; }
+.st-concern .sol-tile { flex-direction: column; align-items: flex-start; gap: .7rem; padding: 1rem; position: relative; }
+.st-concern .st-n { position: absolute; top: .9rem; right: .9rem; }
+.st-concern .st-t small { line-height: 1.4; }
+@media (max-width: 1200px) { .sol-tiles.st-concern { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 960px) { .sol-tiles.st-concern { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 400px) { .st-concern .sol-tile { padding: .9rem .8rem; } .st-concern .st-t b { font-size: .92rem; } }
