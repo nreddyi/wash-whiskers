@@ -1791,3 +1791,18 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
   .s4 .ps-seal { top: -12px; right: 4%; left: auto; }
 }
 .ps-art img { filter: drop-shadow(0 18px 28px rgba(0,30,40,.28)); }
+/* slider3 v2: all slides split style */
+.ps-split { color: #fff; }
+.ps-split.dark { background: #062A33; } .ps-split.teal { background: #00566A; }
+.ps-split .ps-eb { color: var(--aqua); }
+.ps-split .ps-h { color: #fff !important; }
+.ps-split .ps-copy { width: 50%; text-align: left; padding-left: 7rem; }
+.ps-split .ps-copy p { color: rgba(255,255,255,.82); }
+.ps-split .ps-photo img { image-rendering: auto; object-position: center center; }
+.ps-split .ps-badge b { font-size: 2.3rem; }
+@media (max-width: 1100px) { .ps-split .ps-copy { padding-left: 5rem; } }
+@media (max-width: 760px) { .ps-split .ps-copy { width: 100% !important; text-align: center; padding: 2.4rem 1.4rem 0; } .ps-split .ps-badge b { font-size: 1.3rem; } }
+.ps-split .ps-copy { padding-right: 8.5rem; }
+.ps-split .ps-h { font-size: clamp(2.1rem, 3.2vw, 3.3rem); }
+.ps-badge b.big { font-size: 3.4rem; line-height: 1; }
+@media (max-width: 760px) { .ps-split .ps-copy { padding-right: 1.4rem; } .ps-badge b.big { font-size: 2rem; } .ps-split .ps-h { font-size: 1.85rem; } }
