@@ -34,16 +34,33 @@
   <div class="tb-right"><a class="btn btn-teal tb-cta2" href="#contact">Enquire Now <i>↗</i></a><button class="burger" aria-label="Open menu" aria-expanded="false"><span></span></button></div>
 </header>
 
-<!-- HERO CAROUSEL -->
-<section class="hero hero-car" aria-roledescription="carousel" aria-label="Wash &amp; Whiskers highlights">
-  <div class="hero-copy"><div class="hc-slides"><div class="hc-s on" aria-hidden="false"><h1 class="hc-h">Everyday Pet Care, <em>Thoughtfully Made</em></h1><div class="hero-btns"><a class="btn" href="#solutions">Explore Our Products <i>↗</i></a><a class="btn btn-pink" href="#about">Our Brand Story</a></div></div><div class="hc-s" aria-hidden="true"><h2 class="hc-h">From Messy Paws <em>to Happy Tails.</em></h2><div class="hero-btns"><a class="btn" href="#solutions">Find Solutions by Concern <i>↗</i></a><a class="btn btn-pink" href="#contact">Enquire Now</a></div></div><div class="hc-s" aria-hidden="true"><h2 class="hc-h">One Thoughtful Range. <em>So Many Ways to Care.</em></h2><div class="hero-btns"><a class="btn" href="#ranges">Explore Our Range <i>↗</i></a><a class="btn btn-pink" href="#contact">Enquire Now</a></div></div></div>
-    <div class="hero-nav"><button class="hero-arr l" aria-label="Previous slide">←</button><div class="hero-dots" role="tablist"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div><button class="hero-arr r" aria-label="Next slide">→</button></div>
+<!-- HERO SLIDER 3 (promo cards) -->
+<section class="ps-hero" aria-roledescription="carousel" aria-label="Wash &amp; Whiskers highlights">
+  <div class="ps-track">
+    <div class="ps-slide ps-split dark on" aria-hidden="false">
+      <div class="ps-copy"><span class="ps-eb">Everyday Pet Care</span><h1 class="ps-h"><span>Thoughtfully Made</span><span>for Dogs &amp; Cats.</span></h1><p>Grooming, hygiene and home care in one gentle range.</p><a class="ps-btn orange" href="#solutions">Explore Products <i>→</i></a></div>
+      <div class="ps-photo"><img src="images/photos/ss-1.jpg?v=1" alt="Golden retriever and cat in sunglasses"></div>
+      <div class="ps-badge"><small>Safe &amp; gentle</small><b>DOGS<br>&amp; CATS</b><em>Pet Safe</em></div>
+    </div>
+    <div class="ps-slide ps-split dark" aria-hidden="true">
+      <div class="ps-copy"><span class="ps-eb">Waterless Paw Cleaner</span><h2 class="ps-h"><span>From Messy Paws</span><span>to Happy Tails.</span></h2><p>Quick, no-rinse paw care after every walk.</p><a class="ps-btn orange" href="product-waterless-paw-cleaner.html">View Product <i>→</i></a></div>
+      <div class="ps-photo"><img src="images/photos/ss-2.jpg?v=1" alt="Spaniel getting its paw cleaned" loading="lazy"></div>
+      <div class="ps-badge"><small>No water · No rinse</small><b>PAW<br>CARE</b><em>For Dogs</em></div>
+    </div>
+    <div class="ps-slide ps-split teal" aria-hidden="true">
+      <div class="ps-copy"><span class="ps-eb">Gentle Grooming</span><h2 class="ps-h"><span>Clean Coats.</span><span>Happy Pets.</span></h2><p>Shampoos with Oatmeal, Neem &amp; Aloe Vera.</p><a class="ps-btn orange" href="product-5-in-1-shampoo-conditioner.html">View Shampoos <i>→</i></a></div>
+      <div class="ps-photo"><img src="images/photos/ss-3.jpg?v=1" alt="Doodle enjoying a gentle shampoo" loading="lazy"></div>
+      <div class="ps-badge"><small>Paraben &amp; Sulphate</small><b>FREE</b><em>pH Balanced</em></div>
+    </div>
+    <div class="ps-slide ps-split teal" aria-hidden="true">
+      <div class="ps-copy"><span class="ps-eb">Our Range</span><h2 class="ps-h"><span>One Thoughtful Range.</span><span>Many Ways to Care.</span></h2><p>37 products for grooming, hygiene and home.</p><a class="ps-btn orange" href="#ranges">Explore Our Range <i>→</i></a></div>
+      <div class="ps-photo"><img src="images/photos/ss-4.jpg?v=1" alt="Husky and Maine Coon cat" loading="lazy"></div>
+      <div class="ps-badge"><small>Grooming · Hygiene</small><b class="big">37</b><em>Products</em></div>
+    </div>
   </div>
-  <div class="hero-pet hp-dog"><img class="hpi on" src="images/photos/banner-dog.jpg?v=6" alt="Poodle in sunglasses"><img class="hpi" src="images/photos/pet-paw-cleaner.jpg?v=2" alt="Spaniel getting a paw clean" loading="lazy"><img class="hpi" src="images/photos/pet-dry-foam.jpg?v=1" alt="Dalmatian relaxing on a rug" loading="lazy"></div>
-  <div class="hero-pet hp-cat"><img class="hpi on" src="images/photos/banner-cat.jpg?v=6" alt="Cat in sunglasses"><img class="hpi" src="images/photos/pet-cat-shampoo.jpg?v=1" alt="Cat enjoying a gentle wash" loading="lazy"><img class="hpi" src="images/photos/partner-cat.jpg?v=1" alt="Ragdoll cat" loading="lazy"></div>
-  <img class="hero-deco hd-paws" src="images/paws-deco.svg" alt="">
-  <img class="hero-deco hd-star" src="images/star.svg" alt="">
-  <img class="hero-deco hd-star2" src="images/star.svg" alt="">
+  <button class="ps-arr l" aria-label="Previous slide">‹</button><button class="ps-arr r" aria-label="Next slide">›</button>
+  <div class="ps-dots"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button><button aria-label="Slide 4"></button></div>
+  <span class="ps-prog"><i></i></span>
 </section>
 
 <!-- 02 ABOUT / OUR STORY -->
@@ -345,6 +362,24 @@
   var f = document.querySelector('.enq-form'); if (!f) return;
   f.querySelector('select').value = 'General Product Enquiry';
   f.querySelector('textarea').value = "Hi, I'd like to know more about Wash & Whiskers " + q + ".";
+})();
+</script>
+<script>
+(function () {
+  var h = document.querySelector('.ps-hero'); if (!h) return;
+  var sl = h.querySelectorAll('.ps-slide'), d = h.querySelectorAll('.ps-dots button'), bar = h.querySelector('.ps-prog i'), cur = 0, t, D = 6000;
+  var go = function (n) { cur = (n + sl.length) % sl.length;
+    sl.forEach(function (e, i) { e.classList.toggle('on', i === cur); e.setAttribute('aria-hidden', i === cur ? 'false' : 'true'); });
+    d.forEach(function (e, i) { e.classList.toggle('on', i === cur); });
+    bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; };
+  var play = function () { clearInterval(t); t = setInterval(function () { go(cur + 1); }, D); };
+  d.forEach(function (b, i) { b.addEventListener('click', function () { go(i); play(); }); });
+  h.querySelector('.ps-arr.l').addEventListener('click', function () { go(cur - 1); play(); });
+  h.querySelector('.ps-arr.r').addEventListener('click', function () { go(cur + 1); play(); });
+  var x0 = null;
+  h.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  h.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) { go(cur + (dx < 0 ? 1 : -1)); play(); } x0 = null; });
+  play();
 })();
 </script>
 </body>
