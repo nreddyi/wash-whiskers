@@ -1816,3 +1816,21 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 @media (max-width: 760px) { .ps-split .ps-h { font-size: clamp(1.45rem, 7vw, 1.9rem); } }
 @media (max-width: 1000px) and (min-width: 761px) { .ps-split .ps-copy { padding-left: 4rem; padding-right: 3rem; } .ps-split .ps-h { font-size: 1.5rem; } .ps-badge { width: 150px; height: 150px; } .ps-split .ps-badge b { font-size: 1.7rem; } .ps-badge b.big { font-size: 2.4rem; } }
 @media (max-width: 860px) and (min-width: 761px) { .ps-split .ps-h { font-size: 1.3rem; } .ps-split .ps-copy { padding-left: 3.6rem; padding-right: 2.4rem; } }
+/* slider: slightly larger text */
+.ps-split .ps-h { font-size: clamp(1.9rem, 2.85vw, 3.35rem); }
+.ps-split .ps-eb { font-size: 1rem; }
+.ps-split .ps-copy p { font-size: 1.22rem; }
+.ps-split .ps-btn { font-size: 1.08rem; padding: 1.05rem 2.8rem; }
+@media (min-width: 1101px) { .ps-split .ps-copy { padding-left: 6rem; padding-right: 4rem; } }
+@media (max-width: 1100px) and (min-width: 1001px) { .ps-split .ps-h { font-size: 1.95rem; } }
+@media (max-width: 1000px) and (min-width: 861px) { .ps-split .ps-h { font-size: 1.65rem; } }
+@media (max-width: 860px) and (min-width: 761px) { .ps-split .ps-h { font-size: 1.42rem; } }
+@media (max-width: 760px) { .ps-split .ps-h { font-size: clamp(1.6rem, 7.6vw, 2.1rem); } .ps-split .ps-copy p { font-size: 1.05rem; } }
+.ps-split .ps-copy p { max-width: 390px; }
+@media (max-width: 1000px) and (min-width: 761px) { .ps-split .ps-copy p { max-width: 300px; font-size: 1.05rem; } }
+@media (max-width: 920px) and (min-width: 761px) { .ps-split .ps-h { font-size: 1.38rem; } }
+@media (max-width: 760px) { .ps-split .ps-copy p { max-width: none; } }
+@media (max-width: 1000px) and (min-width: 761px) { .ps-split .ps-copy { padding-left: 3.6rem; padding-right: 2rem; } .ps-split .ps-copy p { max-width: 250px; font-size: 1rem; } .ps-badge { width: 140px; height: 140px; } .ps-split .ps-badge b { font-size: 1.5rem; } .ps-badge small { font-size: .65rem; } }
+@media (max-width: 880px) and (min-width: 761px) { .ps-split .ps-h { font-size: 1.25rem; } .ps-split .ps-copy p { max-width: 220px; } }
+@media (max-width: 1200px) and (min-width: 1001px) { .ps-split .ps-copy { padding-left: 5rem; } .ps-split .ps-copy p { max-width: 330px; font-size: 1.1rem; } .ps-split .ps-h { font-size: 1.9rem; } }
+@media (max-width: 1060px) and (min-width: 1001px) { .ps-split .ps-copy { padding-left: 4rem; } .ps-split .ps-h { font-size: 1.7rem; } .ps-split .ps-copy p { max-width: 290px; } }

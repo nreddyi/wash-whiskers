@@ -8,7 +8,7 @@
 <link rel="icon" href="images/favicon.png" type="image/png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=c6-97">
+<link rel="stylesheet" href="css/style.css?v=c6-101">
 </head>
 <body id="top" class="pdp-page">
 
@@ -288,6 +288,24 @@
   var f = document.querySelector('.enq-form'); if (!f) return;
   f.querySelector('select').value = 'General Product Enquiry';
   f.querySelector('textarea').value = "Hi, I'd like to know more about Wash & Whiskers " + q + ".";
+})();
+</script>
+<script>
+(function () {
+  var h = document.querySelector('.ps-hero'); if (!h) return;
+  var sl = h.querySelectorAll('.ps-slide'), d = h.querySelectorAll('.ps-dots button'), bar = h.querySelector('.ps-prog i'), cur = 0, t, D = 6000;
+  var go = function (n) { cur = (n + sl.length) % sl.length;
+    sl.forEach(function (e, i) { e.classList.toggle('on', i === cur); e.setAttribute('aria-hidden', i === cur ? 'false' : 'true'); });
+    d.forEach(function (e, i) { e.classList.toggle('on', i === cur); });
+    bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; };
+  var play = function () { clearInterval(t); t = setInterval(function () { go(cur + 1); }, D); };
+  d.forEach(function (b, i) { b.addEventListener('click', function () { go(i); play(); }); });
+  h.querySelector('.ps-arr.l').addEventListener('click', function () { go(cur - 1); play(); });
+  h.querySelector('.ps-arr.r').addEventListener('click', function () { go(cur + 1); play(); });
+  var x0 = null;
+  h.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  h.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) { go(cur + (dx < 0 ? 1 : -1)); play(); } x0 = null; });
+  play();
 })();
 </script>
 <script>
