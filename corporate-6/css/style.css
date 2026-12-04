@@ -1759,3 +1759,34 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
   .s4 .ps-seal { left: auto; right: 4%; bottom: auto; top: -18px; width: 88px; height: 88px; border-width: 4px; } .s4 .ps-seal b { font-size: .95rem; } .s4 .ps-seal small { font-size: .7rem; }
   .s4 .ps-h { font-size: 1.8rem; }
 }
+/* slider3: bigger, fully visible pets */
+.ps-hero { height: clamp(480px, 40vw, 600px); }
+.ps-art { width: 48%; right: 3%; }
+.ps-art img { max-height: 97%; }
+.s1 .ps-art img { max-height: 96%; }
+.s3 .ps-art img { max-height: 92%; }
+.s4 .ps-art { width: 52%; right: 0; }
+.s4 .ps-art img.pa-1 { max-height: 96%; }
+.s4 .ps-art img.pa-2 { max-height: 86%; }
+.ps-photo img { object-position: center 25%; }
+.ps-copy { width: 50%; }
+@media (max-width: 760px) {
+  .ps-hero { height: 700px; }
+  .ps-art, .s4 .ps-art { height: 56%; }
+  .ps-photo { height: 46%; }
+}
+@media (min-width: 761px) {
+  .s4 .ps-art { width: 44%; right: 1%; }
+  .s4 .ps-art img.pa-1 { max-height: 92%; max-width: 58%; margin-right: -6%; }
+  .s4 .ps-art img.pa-2 { max-height: 84%; max-width: 50%; }
+  .s4 .ps-seal { left: -4%; top: 8%; }
+}
+@media (max-width: 760px) {
+  .ps-copy, .s2 .ps-copy { width: 100% !important; }
+  .ps-art, .s4 .ps-art { width: 100% !important; left: 0; right: 0; height: 52%; }
+  .ps-art img { max-height: 100%; max-width: 96%; }
+  .s4 .ps-art img.pa-1 { max-width: 56%; max-height: 92%; margin-right: -8%; }
+  .s4 .ps-art img.pa-2 { max-width: 50%; max-height: 84%; }
+  .ps-bubble { top: 0; left: 4%; }
+  .s4 .ps-seal { top: -12px; right: 4%; left: auto; }
+}
