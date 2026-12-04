@@ -1790,3 +1790,4 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
   .ps-bubble { top: 0; left: 4%; }
   .s4 .ps-seal { top: -12px; right: 4%; left: auto; }
 }
+.ps-art img { filter: drop-shadow(0 18px 28px rgba(0,30,40,.28)); }
