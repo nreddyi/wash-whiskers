@@ -1834,3 +1834,6 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 @media (max-width: 880px) and (min-width: 761px) { .ps-split .ps-h { font-size: 1.25rem; } .ps-split .ps-copy p { max-width: 220px; } }
 @media (max-width: 1200px) and (min-width: 1001px) { .ps-split .ps-copy { padding-left: 5rem; } .ps-split .ps-copy p { max-width: 330px; font-size: 1.1rem; } .ps-split .ps-h { font-size: 1.9rem; } }
 @media (max-width: 1060px) and (min-width: 1001px) { .ps-split .ps-copy { padding-left: 4rem; } .ps-split .ps-h { font-size: 1.7rem; } .ps-split .ps-copy p { max-width: 290px; } }
+/* main banner: full width, no side gaps */
+.ps-hero { margin: 0 !important; border-radius: 0 !important; }
+@media (max-width: 760px) { .ps-hero { margin: 0 !important; border-radius: 0 !important; } }
