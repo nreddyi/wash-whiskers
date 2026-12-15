@@ -1864,3 +1864,10 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 .sol-tiles.st-range { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 1100px) { .sol-tiles.st-range { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .sol-tiles.st-range { grid-template-columns: 1fr; } .rg-prods img { width: 52px; height: 68px; } }
+
+/* corporate-8: 9 Dec feedback */
+.pg-main.is-video { aspect-ratio: 16 / 9; align-self: start; background: #0b2a33; }
+.pg-main video { object-fit: contain; background: #0b2a33; }
+.social a svg, .enq-social a svg { width: 20px; height: 20px; }
+.am-lead[hidden] { display: none; }
+.pw-grid .pw-item h5 { font-size: 1rem; }
