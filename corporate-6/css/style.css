@@ -1851,3 +1851,4 @@ section[id], .footer-wrap[id] { scroll-margin-top: 90px; }
 @media (max-width: 700px) { .rg-grid.rg3 { grid-template-columns: 1fr; } }
 .sol-tiles.st-range { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 960px) { .sol-tiles.st-range { grid-template-columns: 1fr; } }
+.am-badge { filter: drop-shadow(0 8px 16px rgba(0,60,75,.25)); }
